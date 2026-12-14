@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Nikalo Gaadi</string>
+    <string name="ad_banner_label">Test Banner Ad</string>
+    <string name="ad_interstitial_title">Test Interstitial Ad</string>
+    <string name="ad_rewarded_title">Test Rewarded Ad</string>
+    <string name="ad_close">Close</string>
+    <string name="ad_skip_in">Close in %1$ds</string>
+    <string name="ad_reward_in">Reward in %1$ds</string>
+    <string name="ad_reward_ready">Reward Earned! Claim</string>
+    <string name="ad_close_early">Close Early (No Reward)</string>
+</resources>

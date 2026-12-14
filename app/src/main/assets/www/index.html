@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B1F3B" />
+  <title>Nikalo Gaadi</title>
+  <!-- ANDROID_BRIDGE_INJECT -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ==================== SPLASH SCREEN ==================== -->
+    <section id="screen-splash" class="screen active" aria-label="Splash">
+      <div class="splash-emblem" aria-hidden="true">
+        <svg width="68" height="68" viewBox="0 0 64 64" fill="none">
+          <rect x="17" y="8" width="30" height="48" rx="9" fill="#FFC928" />
+          <rect x="21" y="16" width="22" height="10" rx="4" fill="#1B1F3B" />
+          <rect x="22" y="42" width="20" height="7" rx="3" fill="#1B1F3B" />
+          <rect x="20" y="9" width="7" height="3" rx="1.5" fill="#FFF7C2" />
+          <rect x="37" y="9" width="7" height="3" rx="1.5" fill="#FFF7C2" />
+          <path d="M32 28L38 35H34.5V40H29.5V35H26L32 28Z" fill="#1B1F3B" />
+        </svg>
+      </div>
+      <h1 class="splash-title" id="splash-game-name">Nikalo Gaadi</h1>
+      <p class="splash-sub">Clear The Parking Jam</p>
+    </section>
+
+    <!-- ==================== HOME SCREEN ==================== -->
+    <section id="screen-home" class="screen" aria-label="Home">
+      <header class="top-bar">
+        <div class="pill coin-pill" aria-label="Coins">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#FFC928" />
+            <circle cx="12" cy="12" r="7" stroke="#C79200" stroke-width="2" />
+            <text x="12" y="16" text-anchor="middle" font-size="11" font-weight="900" fill="#1B1F3B">C</text>
+          </svg>
+          <span id="home-coins">100</span>
+        </div>
+        <button id="btn-home-settings" class="btn btn-neutral btn-icon" aria-label="Settings">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="home-hero">
+        <div class="card hero-stage">
+          <div class="hero-road" aria-hidden="true">
+            <div class="hero-cars-row">
+              <svg width="56" height="32" viewBox="0 0 56 32" fill="none">
+                <rect x="2" y="3" width="52" height="26" rx="8" fill="#FF5A5F" />
+                <rect x="34" y="6" width="10" height="20" rx="3" fill="#1E253D" />
+                <rect x="10" y="7" width="7" height="18" rx="3" fill="#1E253D" />
+                <path d="M29 16L22 11V14H17V18H22V21L29 16Z" fill="#FFFFFF" />
+              </svg>
+              <svg width="64" height="34" viewBox="0 0 64 34" fill="none">
+                <rect x="2" y="3" width="60" height="28" rx="9" fill="#FFC928" />
+                <rect x="40" y="6" width="11" height="22" rx="3.5" fill="#1E253D" />
+                <rect x="10" y="7" width="8" height="20" rx="3" fill="#1E253D" />
+                <path d="M35 17L27 11.5V15H20V19H27V22.5L35 17Z" fill="#1B1F3B" />
+              </svg>
+              <svg width="56" height="32" viewBox="0 0 56 32" fill="none">
+                <rect x="2" y="3" width="52" height="26" rx="8" fill="#3DA5FF" />
+                <rect x="34" y="6" width="10" height="20" rx="3" fill="#1E253D" />
+                <rect x="10" y="7" width="7" height="18" rx="3" fill="#1E253D" />
+                <path d="M29 16L22 11V14H17V18H22V21L29 16Z" fill="#FFFFFF" />
+              </svg>
+            </div>
+          </div>
+          <h1 class="brand-title">NIKALO <span class="brand-accent">GAADI</span></h1>
+          <p class="brand-tagline">Tap vehicles in the right order to clear every lot!</p>
+        </div>
+      </div>
+
+      <div class="home-play-wrap">
+        <button id="btn-home-play" class="btn btn-primary btn-lg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5.14v14l11-7-11-7z" />
+          </svg>
+          <span id="home-play-label">PLAY LEVEL 1</span>
+          <span id="home-boss-badge" class="boss-pill hidden">BOSS 2X</span>
+        </button>
+
+        <div class="home-grid">
+          <button id="btn-home-map" class="home-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3DA5FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21 3 6" />
+              <line x1="9" y1="3" x2="9" y2="18" />
+              <line x1="15" y1="6" x2="15" y2="21" />
+            </svg>
+            <span>Levels</span>
+            <span class="home-tile-sub" id="home-stars-label">0 ★</span>
+          </button>
+
+          <button id="btn-home-skins" class="home-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#A66CFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 17H3a1 1 0 0 1-1-1v-4l2.4-5.2A2 2 0 0 1 6.2 5.5h11.6a2 2 0 0 1 1.8 1.3L22 12v4a1 1 0 0 1-1 1h-2" />
+              <circle cx="7" cy="17" r="2" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+            <span>Skins</span>
+            <span class="home-tile-sub" id="home-skin-label">Classic</span>
+          </button>
+
+          <button id="btn-home-daily" class="home-tile">
+            <span id="daily-notif-dot" class="notif-dot hidden"></span>
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFC928" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="8" width="18" height="4" rx="1" />
+              <path d="M12 8v13" />
+              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
+              <path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5" />
+            </svg>
+            <span>Daily</span>
+            <span class="home-tile-sub" id="home-daily-label">Ready!</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LEVEL MAP SCREEN ==================== -->
+    <section id="screen-map" class="screen" aria-label="Level Map">
+      <header class="top-bar">
+        <button id="btn-map-back" class="btn btn-neutral btn-icon" aria-label="Back to Home">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <h2 class="screen-title">Level Map</h2>
+        <div class="pill" id="map-total-stars">0 ★</div>
+      </header>
+
+      <div class="map-pager">
+        <button id="btn-map-prev" class="btn btn-neutral" style="min-height:44px;padding:6px 14px;font-size:13px;">Prev</button>
+        <span id="map-range-label" class="map-range-label">Levels 1 – 50</span>
+        <button id="btn-map-next" class="btn btn-neutral" style="min-height:44px;padding:6px 14px;font-size:13px;">Next</button>
+      </div>
+
+      <div class="scroll-area">
+        <div id="level-grid" class="level-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== GAME SCREEN ==================== -->
+    <section id="screen-game" class="screen" aria-label="Game Board">
+      <header class="hud-row">
+        <button id="btn-game-back" class="btn btn-neutral btn-icon" aria-label="Back">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <div class="hud-center">
+          <div class="level-label">
+            <span id="game-level-num">Level 1</span>
+            <span id="game-boss-tag" class="boss-pill hidden">BOSS 2X</span>
+          </div>
+          <div id="game-hearts" class="hearts-row" aria-label="Hearts"></div>
+        </div>
+
+        <div class="pill coin-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#FFC928" />
+            <text x="12" y="16" text-anchor="middle" font-size="11" font-weight="900" fill="#1B1F3B">C</text>
+          </svg>
+          <span id="game-coins">100</span>
+        </div>
+      </header>
+
+      <div class="hud-subbar">
+        <div class="hud-subbar-left">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC928" aria-hidden="true">
+            <path d="M5 11l1.5-4.5h11L19 11M17.5 16a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m-11 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3M18.92 6c-.2-.58-.76-1-1.42-1h-11c-.66 0-1.22.42-1.42 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8l-2.08-6z" />
+          </svg>
+          <span id="game-cars-left">4 left</span>
+        </div>
+        <div id="game-grid-info" class="hud-subbar-right">6×6 Lot</div>
+      </div>
+
+      <div id="tow-banner" class="tow-banner">
+        <span>Tap any car to airlift it out!</span>
+        <button id="btn-tow-cancel" class="btn btn-neutral" style="min-height:36px;padding:4px 12px;font-size:12px;">Cancel</button>
+      </div>
+
+      <div class="board-stage">
+        <canvas id="game-canvas" aria-label="Parking lot puzzle board"></canvas>
+      </div>
+
+      <div class="action-dock">
+        <button id="btn-restart" class="btn btn-neutral btn-icon" style="width:52px;height:52px;" aria-label="Restart Level">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10" />
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10" />
+          </svg>
+        </button>
+
+        <button id="btn-hint" class="btn btn-primary power-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18h6" />
+            <path d="M10 22h4" />
+            <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" />
+          </svg>
+          <div class="power-meta">
+            <span class="power-title">Hint</span>
+            <span class="power-cost" id="hint-cost-label">50 / Ad</span>
+          </div>
+        </button>
+
+        <button id="btn-tow" class="btn btn-secondary power-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v10" />
+            <path d="M9 13a3 3 0 1 0 6 0" />
+            <path d="M4 18h16" />
+            <path d="M6 18l2-3h8l2 3" />
+          </svg>
+          <div class="power-meta">
+            <span class="power-title">Tow Truck</span>
+            <span class="power-cost" id="tow-cost-label">100 / Ad</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SKINS SCREEN ==================== -->
+    <section id="screen-skins" class="screen" aria-label="Car Skins">
+      <header class="top-bar">
+        <button id="btn-skins-back" class="btn btn-neutral btn-icon" aria-label="Back to Home">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <h2 class="screen-title">Car Skins</h2>
+        <div class="pill coin-pill">
+          <span id="skins-coins">100</span>
+        </div>
+      </header>
+      <div class="scroll-area" style="margin-top:8px;">
+        <div id="skins-list" class="skins-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SETTINGS SCREEN ==================== -->
+    <section id="screen-settings" class="screen" aria-label="Settings">
+      <header class="top-bar">
+        <button id="btn-settings-back" class="btn btn-neutral btn-icon" aria-label="Back to Home">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <h2 class="screen-title">Settings</h2>
+        <div style="width:48px;"></div>
+      </header>
+
+      <div class="scroll-area">
+        <div class="settings-list">
+          <div class="card setting-row">
+            <div class="setting-label-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC928" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+              </svg>
+              <div>
+                <div class="setting-title">Sound Effects</div>
+                <div class="setting-sub">Engine, horn, and win audio</div>
+              </div>
+            </div>
+            <button id="toggle-sound" class="toggle-btn on" role="switch" aria-checked="true" aria-label="Toggle Sound Effects">
+              <span class="toggle-knob"></span>
+            </button>
+          </div>
+
+          <div class="card setting-row">
+            <div class="setting-label-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3DA5FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+              <div>
+                <div class="setting-title">Background Music</div>
+                <div class="setting-sub">Soft relaxing beat loop</div>
+              </div>
+            </div>
+            <button id="toggle-music" class="toggle-btn" role="switch" aria-checked="false" aria-label="Toggle Background Music">
+              <span class="toggle-knob"></span>
+            </button>
+          </div>
+
+          <div class="card setting-row">
+            <div class="setting-label-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2ECC71" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="4" width="10" height="16" rx="2" />
+                <path d="M3 8v8" />
+                <path d="M21 8v8" />
+              </svg>
+              <div>
+                <div class="setting-title">Vibration</div>
+                <div class="setting-sub">Haptic feedback on actions</div>
+              </div>
+            </div>
+            <button id="toggle-vibration" class="toggle-btn on" role="switch" aria-checked="true" aria-label="Toggle Vibration">
+              <span class="toggle-knob"></span>
+            </button>
+          </div>
+
+          <button id="btn-privacy" class="btn btn-neutral" style="width:100%;justify-content:space-between;padding:14px 18px;margin-top:6px;">
+            <span>Privacy Policy</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+          </button>
+
+          <button id="btn-reset-save" class="btn btn-danger" style="width:100%;margin-top:4px;">
+            Reset All Progress
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WIN MODAL ==================== -->
+    <div id="modal-win" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="win-title">
+      <div class="card modal-card">
+        <div id="win-boss-banner" class="boss-pill hidden" style="margin-bottom:8px;">BOSS LOT CLEARED • 2X COINS</div>
+        <h2 id="win-title" class="modal-title">Lot Cleared!</h2>
+        <p id="win-sub" class="modal-sub">Level 1 Complete</p>
+        <div id="win-stars" class="win-stars"></div>
+        <div class="reward-box">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" fill="#FFC928" />
+            <circle cx="12" cy="12" r="7" stroke="#C79200" stroke-width="2" />
+          </svg>
+          <span id="win-coins-earned">+35</span>
+        </div>
+        <div class="modal-actions">
+          <button id="btn-win-double" class="btn btn-success">
+            <span class="tv-icon-slot"></span>
+            <span>2X COINS</span>
+          </button>
+          <button id="btn-win-next" class="btn btn-primary btn-lg">NEXT LEVEL</button>
+          <div class="modal-row">
+            <button id="btn-win-replay" class="btn btn-neutral">Replay</button>
+            <button id="btn-win-home" class="btn btn-neutral">Home</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== LOSE MODAL ==================== -->
+    <div id="modal-lose" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lose-title">
+      <div class="card modal-card">
+        <h2 id="lose-title" class="modal-title" style="color:#FF4D5E;">Traffic Jammed!</h2>
+        <p class="modal-sub">You ran out of hearts. Refill all 3 hearts and keep going!</p>
+        <div class="modal-actions">
+          <button id="btn-lose-ad-refill" class="btn btn-success">
+            <span class="tv-icon-slot"></span>
+            <span>REFILL HEARTS (FREE)</span>
+          </button>
+          <button id="btn-lose-coin-refill" class="btn btn-primary">
+            <span id="lose-coin-refill-label">REFILL HEARTS (80 COINS)</span>
+          </button>
+          <div class="modal-row">
+            <button id="btn-lose-retry" class="btn btn-secondary">Retry</button>
+            <button id="btn-lose-home" class="btn btn-neutral">Home</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== POWERUP MODAL (HINT / TOW) ==================== -->
+    <div id="modal-powerup" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="powerup-title">
+      <div class="card modal-card">
+        <h2 id="powerup-title" class="modal-title">Hint</h2>
+        <p id="powerup-desc" class="modal-sub">Highlight a vehicle that can drive out right now.</p>
+        <div class="modal-actions">
+          <button id="btn-powerup-ad" class="btn btn-success">
+            <span class="tv-icon-slot"></span>
+            <span>WATCH AD (FREE)</span>
+          </button>
+          <button id="btn-powerup-coins" class="btn btn-primary">USE 50 COINS</button>
+          <button id="btn-powerup-cancel" class="btn btn-neutral">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== DAILY REWARD MODAL ==================== -->
+    <div id="modal-daily" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="daily-title">
+      <div class="card modal-card">
+        <h2 id="daily-title" class="modal-title">Daily Reward</h2>
+        <p id="daily-sub" class="modal-sub">Come back every day for bigger coin bonuses!</p>
+        <div id="daily-grid" class="daily-grid"></div>
+        <div class="modal-actions">
+          <button id="btn-daily-double" class="btn btn-success">
+            <span class="tv-icon-slot"></span>
+            <span id="daily-double-label">CLAIM 2X</span>
+          </button>
+          <button id="btn-daily-claim" class="btn btn-primary">CLAIM REWARD</button>
+          <button id="btn-daily-close" class="btn btn-neutral">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== EXIT CONFIRM MODAL ==================== -->
+    <div id="modal-exit" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="exit-title">
+      <div class="card modal-card">
+        <h2 id="exit-title" class="modal-title">Exit Game?</h2>
+        <p class="modal-sub">Your progress is automatically saved.</p>
+        <div class="modal-row">
+          <button id="btn-exit-no" class="btn btn-neutral">Stay</button>
+          <button id="btn-exit-yes" class="btn btn-danger">Exit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== RESET CONFIRM MODAL ==================== -->
+    <div id="modal-reset" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reset-title">
+      <div class="card modal-card">
+        <h2 id="reset-title" class="modal-title" style="color:#FF4D5E;">Reset Progress?</h2>
+        <p class="modal-sub">This clears your level progress, stars, skins, and coins.</p>
+        <div class="modal-row">
+          <button id="btn-reset-no" class="btn btn-neutral">Cancel</button>
+          <button id="btn-reset-yes" class="btn btn-danger">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="bridge.js"></script>
+  <script src="storage.js"></script>
+  <script src="audio.js"></script>
+  <script src="levels.js"></script>
+  <script src="renderer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

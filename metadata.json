@@ -1,0 +1,6 @@
+{
+  "name": "Nikalo Gaadi",
+  "description": "Offline top-down parking jam escape puzzle game with unlimited guaranteed-solvable levels, custom car skins, daily rewards, and AdMob GameBridge integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
